@@ -1,5 +1,13 @@
 # Showroom
 
+## Onze drie afspraken
+
+1. Ik ben geen developer: leg alles uit in gewone taal.
+2. Ik vraag alles wat ik niet snap.
+3. Eerst een plan, dan pas bouwen.
+
+Junior is marketeer (online marketing) bij Blijdesteijn Mode. Gebruik voor pagina's het Blijdesteijn design system.
+
 Dit is de showroom van een deelnemer aan de Claude Code-sessies van de AI Mode Alliance (EK Retail, 17 december en 19 januari). De showroom is een eigen website waarop de deelnemer laat zien wat hij of zij in deze reeks bouwt. Elke tool komt als eigen pagina in deze showroom.
 
 ## Afspraken met Claude
@@ -109,3 +117,5 @@ Liever niet verhuizen maar een kopie? Een fork houdt de geschiedenis, maar blijf
 ## Waar we gebleven zijn
 
 (Hier schrijft Claude aan het eind van elke sessie op wat er gebouwd is, waar de deelnemer gebleven is en wat de volgende stap is.)
+
+- 17 december: showroom aangemaakt (ai-mode-alliance/showroom-Junior) en voorpagina `public/index.html` gemaakt in de stijl van het Blijdesteijn Design System (crème, merkinkt, goud/beige, seizoensrood FW26). De merkfonts Cocogoose Pro en DIN Pro staan bewust niet in de repository (licentie, openbare repository); de pagina noemt ze wel als eerste keus. Plek "Mijn tools" heeft twee lege kaarten met "Volgt". Volgende stap: de eerste tool bedenken en plannen.
